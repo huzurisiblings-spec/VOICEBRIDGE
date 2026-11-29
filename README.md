@@ -1,6 +1,4 @@
 # VOICEBRIDGE
-A multilingual, voice-first platform for discovering educational opportunities.
-# VOICEBRIDGE
 ### Your Voice. Your Opportunities. Your Access.
 
 VOICEBRIDGE is a multilingual, voice-first platform designed to make educational opportunities easier to discover and understand.
